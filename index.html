@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume — ณราการณ์ หลวงคำ (Narakarn Louangkam)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#4f46e5;
+      --brand-2:#22d3ee;
+      --ink:#0f172a;
+      --muted:#64748b;
+      --paper:#ffffff;
+      --soft:#f1f5f9;
+    }
+    html{scroll-behavior:smooth;}
+    body{
+      padding-top:72px;
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+      color:var(--ink);
+      background: linear-gradient(180deg,#f8fafc 0%, #f8fafc 40%, #f0f9ff 100%);
+    }
+    .navbar{
+      backdrop-filter:saturate(180%) blur(8px);
+    }
+    .brand-dot{
+      width:.6rem;height:.6rem;border-radius:50%;
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));
+      display:inline-block;margin-right:.5rem;
+    }
+    section{padding:80px 0;}
+    .avatar{
+      width:200px;height:200px;object-fit:cover;border-radius:50%;
+      box-shadow:0 10px 30px rgba(15,23,42,.15), 0 0 0 6px #fff, 0 0 0 10px rgba(79,70,229,.15);
+    }
+    .hero{
+      background:
+        radial-gradient(1200px 600px at 20% -10%, rgba(79,70,229,.15), transparent 60%),
+        radial-gradient(900px 500px at 90% 10%, rgba(34,211,238,.18), transparent 60%);
+    }
+    .lead-compact{max-width:65ch}
+    .chip{
+      display:inline-block;padding:.45rem .75rem;border-radius:999px;
+      background:#eef2ff;border:1px solid rgba(79,70,229,.25);margin:.25rem;
+      font-weight:600;font-size:.9rem
+    }
+    .chip.muted{background:#f1f5f9;border-color:#e2e8f0;color:#334155}
+    .fade-border{border-top:1px dashed #e5e7eb}
+    .card-clean{
+      background:var(--paper);border:1px solid rgba(15,23,42,.08);border-radius:1rem;
+      box-shadow:0 6px 18px rgba(2,6,23,.06)
+    }
+    .section-title{
+      font-weight:800;letter-spacing:.2px
+    }
+    .code-tag{
+      font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+      background:#0b1220;color:#e2e8f0;border-radius:.5rem;padding:.25rem .5rem;font-size:.85rem
+    }
+    .ol-clean li{margin-bottom:.35rem}
+    .nav-link{font-weight:600}
+    .nav-link:hover{color:var(--brand)}
+    a{color:var(--brand)}
+    a:hover{color:#3730a3}
+    @media (prefers-color-scheme: dark){
+      body{background:linear-gradient(180deg,#0b1020 0%, #0b1020 35%, #0a0f1a 100%);color:#e2e8f0}
+      .navbar{background:#0b1020!important;border-color:#0f172a!important}
+      .card-clean{background:#0f172a;border-color:#1e293b}
+      .chip{background:rgba(79,70,229,.15);border-color:rgba(79,70,229,.35);color:#c7d2fe}
+      .chip.muted{background:#111827;border-color:#1f2937;color:#cbd5e1}
+      .fade-border{border-top:1px dashed #334155}
+      a{color:#93c5fd}
+      a:hover{color:#60a5fa}
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-white border-bottom fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#top"><span class="brand-dot"></span>My Resume</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="mainNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work">Employment History</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top" class="py-5 hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-auto text-center text-lg-start">
+          <img src="รูปหน้าตรง.png" alt="Profile photo" class="avatar">
+        </div>
+        <div class="col">
+          <h1 class="display-5 fw-bold mb-1">Mr.Narakarn Louangkam</h1>
+          <p class="mb-2"><em>สาขาวิชา เทคโนโลยีสารสนเทศและดิจิทัล</em></p>
+          <p class="mb-1">คณะ วิศวะกรรมศาสตร์</p>
+          <p class="mb-0">ชื่อสถาบัน: <a href="http://pim.ac.th" target="_blank" rel="noopener">Panyapiwat Institute of Management (PIM)</a></p>
+          <p class="lead lead-compact mt-3">
+            สนใจงาน <strong>Software Tester / QA</strong> เน้นการเขียน Test Case, การทดสอบแบบ Manual และการทำงานร่วมกับทีมเพื่อยกระดับคุณภาพซอฟต์แวร์อย่างต่อเนื่อง
+          </p>
+          <div class="mt-2">
+            <span class="code-tag">role: "Tester"</span>
+            <span class="code-tag">mode: "Manual"</span>
+            <span class="code-tag">focus: "Quality"</span>
+          </div>
+        </div>
+      </div>
+      <hr class="mt-5 fade-border">
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title mb-4">About Me</h2>
+      <p>
+        ชอบลงมือทำจริง ติดตามเทคโนโลยี และพัฒนาตัวเองสม่ำเสมอ
+        ให้ความสำคัญกับการออกแบบ Test Case ที่ชัดเจน การบันทึกบั๊กอย่างเป็นระบบ และการสื่อสารกับทีมพัฒนา
+      </p>
+      <div class="mt-3">
+        <span class="chip">Manual Testing</span>
+        <span class="chip">Test Case &amp; Scenario</span>
+        <span class="chip">Bug Reporting</span>
+        <span class="chip muted">GitHub</span>
+        <span class="chip muted">HTML/CSS/JS</span>
+        <span class="chip muted">Windows Server</span>
+        <span class="chip muted">SQL</span>
+        <span class="chip muted">Arduino/Firebase</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="bg-transparent">
+    <div class="container">
+      <h2 class="section-title mb-4">Education</h2>
+      <div class="row g-4">
+        <div class="col-md-8">
+          <div class="p-4 card-clean h-100">
+            <h3 class="h5 fw-bold mb-1">Panyapiwat Institute of Management (PIM)</h3>
+            <p class="mb-1">Faculty of Engineering and Technology</p>
+            <p class="mb-2">Major: Digital &amp; Information Technology — <strong>GPAX: 3.25</strong></p>
+            <p class="mb-0 text-secondary">1 June 2024 – Present</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 card-clean h-100">
+            <h4 class="h6 text-uppercase text-secondary">หลักสูตร/ทักษะที่เกี่ยวข้อง</h4>
+            <ul class="mb-0">
+              <li>Database &amp; SQL</li>
+              <li>Java / JavaScript / C++</li>
+              <li>Computer Networks</li>
+              <li>IoT: Arduino &amp; Firebase</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="container">
+      <h2 class="section-title mb-4">Employment History</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="p-4 card-clean h-100">
+            <h3 class="h5 mb-1">Part-time Staff — McDonald’s</h3>
+            <p class="mb-2 text-secondary">1 April 2024 – 31 May 2025</p>
+            <ul class="mb-0">
+              <li>บริการลูกค้า รับออเดอร์ และจัดเตรียมอาหาร</li>
+              <li>ดูแลความสะอาดและทำงานเป็นทีม</li>
+              <li>แก้ปัญหาเฉพาะหน้าในงานประจำวัน</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="p-4 card-clean h-100">
+            <h3 class="h5 mb-1">Part-time Staff — 7-Eleven</h3>
+            <p class="mb-2 text-secondary">1 March 2025 – 31 May 2025</p>
+            <ul class="mb-0">
+              <li>แคชเชียร์ จัดสินค้า เช็กสต็อก ดูแลความเรียบร้อย</li>
+              <li>ฝึกบริหารเวลาและวินัยในสภาพแวดล้อมจริง</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <hr class="my-5 fade-border">
+    </div>
+  </section>
+
+  <section id="projects" class="bg-transparent">
+    <div class="container">
+      <h2 class="section-title mb-4">Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="p-4 card-clean h-100">
+            <h3 class="h6 text-uppercase text-secondary mb-1">Car Rental System (Database Project)</h3>
+            <ul class="mb-0">
+              <li>พัฒนาแอปด้วย NetBeans เชื่อม XAMPP/SQL</li>
+              <li>ออกแบบฐานข้อมูลผู้ใช้และประวัติการเช่า</li>
+              <li>ฝึกใช้งาน SQL และการเชื่อมต่อฐานข้อมูลจริง</li>
+            </ul>
+            <div class="mt-3">
+              <span class="chip">SQL</span><span class="chip">NetBeans</span><span class="chip">XAMPP</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="p-4 card-clean h-100">
+            <h3 class="h6 text-uppercase text-secondary mb-1">IoT: Motion Detection System</h3>
+            <ul class="mb-0">
+              <li>พัฒนา C++ บน Arduino ตรวจจับความเคลื่อนไหว</li>
+              <li>เชื่อม Firebase และส่งแจ้งเตือนผ่าน Telegram</li>
+            </ul>
+            <div class="mt-3">
+              <span class="chip">C++</span><span class="chip">Arduino</span><span class="chip">Firebase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr class="my-5 fade-border">
+      <div class="row g-4">
+        <div class="col-12">
+          <div class="p-4 card-clean">
+            <h3 class="h6 text-uppercase text-secondary mb-2">QA/Tester Focus</h3>
+            <div class="d-flex flex-wrap align-items-center">
+              <span class="chip">Write Test Cases</span>
+              <span class="chip">Exploratory Testing</span>
+              <span class="chip">Bug Reproduction</span>
+              <span class="chip">Basic DevTools</span>
+              <span class="chip">API Basics</span>
+              <span class="chip">Version Control</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title mb-4">Skills</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="p-4 card-clean h-100">
+            <h3 class="h6 text-uppercase text-secondary">Technical</h3>
+            <ul class="mb-0">
+              <li>System &amp; Server: Windows Server, Remote Administration</li>
+              <li>Database: SQL, XAMPP, NetBeans</li>
+              <li>Programming: Java, JavaScript, C++</li>
+              <li>IoT &amp; Hardware: Arduino, Firebase, Sensor Integration</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="p-4 card-clean h-100">
+            <h3 class="h6 text-uppercase text-secondary">Soft Skills</h3>
+            <ul class="mb-0">
+              <li>Teamwork</li>
+              <li>Time Management</li>
+              <li>Problem-solving</li>
+            </ul>
+            <h3 class="h6 text-uppercase text-secondary mt-4">Languages</h3>
+            <ul class="mb-0">
+              <li>Thai — Native</li>
+              <li>English — Intermediate (reading, writing, speaking)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="bg-transparent">
+    <div class="container">
+      <h2 class="section-title mb-4">Contact</h2>
+      <ol class="ol-clean">
+        <li>
+          อีเมล:
+          <span>narakarnlk</span>
+          <img alt="(at)" style="height:18px;vertical-align:baseline"
+               src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><circle cx='30' cy='30' r='28' fill='white' stroke='black' stroke-width='3'/><text x='30' y='38' font-size='36' font-family='Arial' text-anchor='middle'>@</text></svg>">
+          <span>gmail.com</span>
+        </li>
+        <li>โทร: 082-198-7239</li>
+        <li>ที่อยู่: 32 Chaeng Watthana Wes Building, Soi 5, Bang Talat, Pak Kret, Nonthaburi 11120, Thailand</li>
+        <li>สถาบัน: <a href="http://pim.ac.th" target="_blank" rel="noopener">PIM</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+      <small class="text-secondary">© 2025 Narakarn Louangkam — Resume</small>
+      <a class="text-decoration-none" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
